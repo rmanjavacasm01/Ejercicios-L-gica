@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Ejercicios de lógica de programación JavaScript</h1>
+    <button onclick="diceNota()">Dice nota</button>
+    <button onclick="calcularMedia()">Calcular nota media</button>
+    <script>
+        function diceNota(){
+            let nota=prompt ("Dime la nota numérica");
+            let notaNum=Number(nota);
+            if (notaNum<0 || notaNum>10){
+                alert("Nota erronea")
+                return;
+            }
+            if (notaNum<3) {
+                alert("Muy deficiente")
+                return;
+            }
+            if (notaNum>=3 && notaNum<5) {
+                alert("Insuficiente")
+                return;
+            }
+            if (notaNum>=5 && notaNum<6) {
+                alert("Suficiente")
+                return;
+            }
+            if (notaNum>=6 && notaNum<7) {
+                alert("Bien")
+                return;
+            }
+            if (notaNum>=7 && notaNum<9) {
+                alert("Notable")
+                return;
+            }
+            if (notaNum>=9 && notaNum<10) {
+                alert("Sobresaliente")
+                return;
+            }
+            if (notaNum === 10) {
+                alert("Matrícula de honor")
+                return;
+            }
+
+            
+            
+        }
+        function calcularMedia(){
+            let n1 = Number (prompt("Dime la primera nota"));
+            let n2 = Number (prompt("Dime la segunda nota"));
+            let n3 = Number (prompt("Dime la tercera nota"));
+
+            let media = (n1 + n2 + n3) / 3;
+            alert("La nota media es: " + media);
+            if (media<5){
+                alert("No apruebas crack")
+            }
+            if (media>5){
+                alert("Enhorabuena, estas aprobado!")
+            }
+            
+        }
+    </script>
+</body>
+</html>
